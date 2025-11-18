@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Vendetta | RPG - Máfia de Palermo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="assets/logo.png" alt="Logo La Vendetta">
+        </div>
+        <h1>LA VENDETTA</h1>
+        <p>Guerra de Famílias nas Ruas de Palermo</p>
+    </header>
+
+    <nav class="menu-principal">
+        <a href="#enredo" class="btn-nav">Enredo: A Tomada de Palermo</a>
+        <a href="#personagens" class="btn-nav">Os Capos (Líderes da Máfia)</a>
+        <a href="#sistema" class="btn-nav">Sistema de Pontos (Turnos)</a>
+        <a href="#regras" class="btn-nav">Regras do Jogo</a>
+        <a href="#mapa" class="btn-nav">O Território: Mapa de Palermo</a>
+        <a href="#historias" class="btn-nav">As Quatro Famílias</a>
+        <a href="#galeria" class="btn-nav">Palermo: O Cenário</a>
+        <a href="#contato" class="btn-nav">Contato e WhatsApp</a>
+    </nav>
+
+    <main>
+        
+        <section id="enredo" class="content-section">
+            <h2>🍷 O Enredo: Il Sangue Chiama (O Sangue Chama)</h2>
+            <div class="imagem-de-fundo-enredo">
+                [LOCAL PARA IMAGEM PRINCIPAL DO ENREDO]
+            </div>
+            <p>
+                Palermo, capital da Sicília, é uma cidade de história, beleza... e sangue. Após a queda do antigo Padrinho, um vácuo de poder se instalou, dividindo a cidade entre quatro poderosas Famílias, cada uma buscando o controle total dos bairros mais lucrativos.
+            </p>
+            <p>
+                A disputa central é pelo domínio dos bairros históricos: **Kalsa, Il Capo, La Vucciria e Monte di Pietà**. Cada decisão, cada aliança e cada traição definirá quem será o próximo "Capo dei Capi" (Chefe dos Chefes) e quem será enterrado na escuridão.
+            </p>
+        </section>
+
+        <section id="personagens" class="content-section">
+            <h2>🔪 I Capos: Os Quatro Pilares da Vingança</h2>
+            <div class="capos-grid">
+                
+                <div class="capo-card">
+                    <img src="assets/capo_01.jpg" alt="Líder Famiglia Corleone">
+                    <h3>Don Vito "Il Drago" (Famiglia Corleone)</h3>
+                    <p>Descrição: O estrategista frio. Focado em tomar **Kalsa**, ele valoriza a tradição e a discrição, preferindo acordos secretos a banhos de sangue abertos.</p>
+                </div>
+
+                <div class="capo-card">
+                    <img src="assets/capo_02.jpg" alt="Líder Famiglia Genovese">
+                    <h3>Contessa Sofia "La Lupa" (Famiglia Genovese)</h3>
+                    <p>Descrição: A dama de ferro. Líder implacável que mira o lucrativo mercado de **Il Capo**. Sua força reside em sua rede de informantes e sua capacidade de manipulação.</p>
+                </div>
+
+                <div class="capo-card">
+                    <img src="assets/capo_03.jpg" alt="Líder Famiglia Lucchese">
+                    <h3>Luca "O Martelo" (Famiglia Lucchese)</h3>
+                    <p>Descrição: O Executor brutal. Seu território é **La Vucciria**, onde o contrabando e os negócios rápidos exigem mão pesada. É movido pela força bruta e lealdade cega.</p>
+                </div>
+
+                <div class="capo-card">
+                    <img src="assets/capo_04.jpg" alt="Líder Famiglia Gambino">
+                    <h3>Padre Giovanni (Famiglia Gambino)</h3>
+                    <p>Descrição: O Místico e Cético. Controla **Monte di Pietà**, utilizando a aparência de religiosidade para esconder suas operações. Busca o controle através da influência política e espiritual.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="sistema" class="content-section">
+            <h2>💰 Sistema de Renda e Pontos de Ação (A Fazenda)</h2>
+            <p>Este sistema simula o controle territorial e a influência da sua Família em Palermo:</p>
+            <ul>
+                <li>**Pontos de Influência (PI):** Representam a força política e o respeito nos bairros. São usados para alianças e suborno.</li>
+                <li>**Recursos (R):** O dinheiro gerado pelos negócios (mercados, contrabando, extorsão). Essenciais para comprar equipamentos e recrutar soldados.</li>
+                <li>**O Turno:** Cada ciclo de jogo representa um mês na cidade. No início de cada turno, você gera R e PI com base nos bairros que controla (**Kalsa, Il Capo, La Vucciria, Monte di Pietà**).</li>
+                <li>**Ações por Turno:** Cada jogador tem 3 Ações por Turno: (1) Negócio Secreto, (2) Movimentação Estratégica, e (3) Ataque/Defesa de Território.</li>
+            </ul>
+        </section>
+
+        <section id="regras" class="content-section">
+            <h2>📜 Regras do Jogo: O Código de Silêncio (Omertà)</h2>
+            <p>O jogo é conduzido pelo Mestre (DM) com base nestas regras fundamentais:</p>
+            <ol>
+                <li>**Morte Permanente:** Na máfia, a morte é final. Se seu Capo for eliminado, sua Família perde o jogo.</li>
+                <li>**Teste de Ação (D20):** Todas as ações incertas são resolvidas com um teste de D20 (dado de 20 faces) + Bônus de Habilidade. O Mestre define a Dificuldade (CD).</li>
+                <li>**Alianças:** Acordos e alianças são permitidos, mas a traição é sempre uma opção – com suas devidas consequências (perda de PI, inimigos permanentes).</li>
+                <li>**O Território é Tudo:** O objetivo final é controlar 3 dos 4 bairros principais. Quem atingir este marco primeiro, se torna o Capo dei Capi.</li>
+            </ol>
+        </section>
+
+        <section id="mapa" class="content-section">
+            <h2>🗺️ O Território: Palermo em Chamas</h2>
+            <p>Este mapa ilustra a divisão de poder inicial na cidade de Palermo. A luta pelo controle é intensa.</p>
+            <div class="mapa-container">
+                <img src="assets/mapa_palermo.jpg" alt="Mapa Ilustrativo de Palermo com os Bairros Kalsa, Il Capo, La Vucciria e Monte di Pietà destacados.">
+                [LOCAL PARA IMAGEM/ILUSTRAÇÃO DO MAPA DETALHADO]
+            </div>
+            <p>Os principais pontos de interesse incluem o Porto (contrabando), o Palazzo dei Normanni (política) e as Catacumbas (encontros secretos).</p>
+        </section>
+
+        <section id="galeria" class="content-section">
+            <h2>📸 Galeria: Palermo, A Cenário da Vendetta</h2>
+            <p>A beleza e a decadência da cidade que serve de palco para nossa guerra.</p>
+            <div class="galeria-grades">
+                <figure>
+                    <img src="assets/fotos_cidade/foto_01.jpg" alt="Imagem da Catedral de Palermo">
+                    <figcaption>A Catedral: Onde a fé e a corrupção se encontram.</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/fotos_cidade/foto_02.jpg" alt="Imagem do Mercado de Vucciria">
+                    <figcaption>Vucciria: O coração pulsante dos negócios obscuros.</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/fotos_cidade/foto_03.jpg" alt="Imagem de uma rua estreita em Kalsa">
+                    <figcaption>Kalsa: Labirintos onde a justiça nunca chega.</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/fotos_cidade/foto_04.jpg" alt="Imagem do Teatro Massimo">
+                    <figcaption>Teatro Massimo: Palco para encontros de alto risco.</figcaption>
+                </figure>
+                </div>
+        </section>
+        
+        <section id="historias" class="content-section">
+            <h2>📜 As Famílias: Tradição, Crime e Vingança</h2>
+            
+            <div class="historia-familia">
+                <img src="assets/historias/corleone.jpg" alt="Símbolo Famiglia Corleone">
+                <h3>Famiglia Corleone: A Velha Guarda</h3>
+                <p>Nascida nas montanhas, esta Família representa a tradição. Seu poder não está no número, mas na **Omertà** e no respeito conquistado com punhos de ferro. Seu objetivo é restaurar a ordem antiga e dominar Kalsa.</p>
+            </div>
+
+            <div class="historia-familia">
+                <img src="assets/historias/genovese.jpg" alt="Símbolo Famiglia Genovese">
+                <h3>Famiglia Genovese: A Teia de Aranha</h3>
+                <p>Especializada em lavagem de dinheiro e política. Liderada pela Contessa Sofia, utiliza a elegância e a inteligência para infiltrar-se nas instituições da cidade. Controla o Mercado Il Capo com precisão cirúrgica.</p>
+            </div>
+
+            <div class="historia-familia">
+                <img src="assets/historias/lucchese.jpg" alt="Símbolo Famiglia Lucchese">
+                <h3>Famiglia Lucchese: Os Brutais</h3>
+                <p>A força mais violenta e menos sutil. Atua em La Vucciria, dominando o submundo do contrabando e da extorsão a pequenos comerciantes. Sua estratégia é o medo e a destruição rápida do adversário.</p>
+            </div>
+
+            <div class="historia-familia">
+                <img src="assets/historias/gambino.jpg" alt="Símbolo Famiglia Gambino">
+                <h3>Famiglia Gambino: A Sombra da Igreja</h3>
+                <p>Com laços profundos na Igreja e no sistema judiciário, esta Família opera nas sombras de Monte di Pietà. O poder de Padre Giovanni reside em sua capacidade de perdoar pecados... ou de eliminá-los.</p>
+            </div>
+
+        </section>
+
+        <section id="contato" class="content-section">
+            <h2>📞 Contato: Junte-se à Família</h2>
+            <p>Interessado em entrar no mundo de "La Vendetta"? Fale diretamente com o Mestre do Jogo para saber mais sobre as próximas sessões e regras.</p>
+            <div class="contato-info">
+                <p>Mestre do Jogo: [Seu Nome/Nick]</p>
+                <p>Entre em contato via WhatsApp:</p>
+                <a href="https://wa.me/SEUNUMERO" target="_blank" class="btn-whatsapp">
+                    Enviar Mensagem no WhatsApp
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 La Vendetta RPG. Todos os direitos reservados. | Criado para a Comunidade.</p>
+    </footer>
+
+    </body>
+</html>
